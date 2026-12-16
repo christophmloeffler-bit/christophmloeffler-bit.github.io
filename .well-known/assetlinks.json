@@ -12,3 +12,17 @@
     }
   }
 ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.christophmloeffler_bit.twa2",
+      "sha256_cert_fingerprints": [
+        "5A:DD:A6:74:0A:E2:47:6F:D5:63:11:EB:B4:C8:5E:30:D1:48:6B:CD:42:F1:40:24:7B:9B:F8:3C:BC:20:BF:8D"
+      ]
+    }
+  }
+]
