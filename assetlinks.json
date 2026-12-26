@@ -1,0 +1,38 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.christophmloeffler_bit.twa",
+      "sha256_cert_fingerprints": [
+        "80:DE:E9:56:56:99:42:4F:EB:E1:92:CC:66:80:18:5D:3B:CE:33:C4:6E:92:8E:AE:F1:66:43:5A:ED:B0:04:20"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.christophmloeffler_bit.twa2",
+      "sha256_cert_fingerprints": [
+        "5A:DD:A6:74:0A:E2:47:6F:D5:63:11:EB:B4:C8:5E:30:D1:48:6B:CD:42:F1:40:24:7B:9B:F8:3C:BC:20:BF:8D"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.christophmloeffler_bit.twa3",
+      "sha256_cert_fingerprints": [
+        "56:82:F7:2B:13:9B:04:1F:45:06:22:E5:10:40:10:EF:1D:96:27:D0:F2:01:AA:F7:F1:30:C8:F6:53:14:E2:B4"
+      ]
+    }
+  }
+]
